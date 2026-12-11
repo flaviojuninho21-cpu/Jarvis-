@@ -1,2 +1,2 @@
 plugins { id 'com.android.application' version '8.7.3' }
-android { namespace 'com.jarvis.mobile'; compileSdk 35; defaultConfig { applicationId 'com.jarvis.mobile'; minSdk 26; targetSdk 32; versionCode 2; versionName '2.0-beta' } }
+android { namespace 'com.jarvis.mobile'; compileSdk 35; defaultConfig { applicationId 'com.jarvis.mobile'; minSdk 26; targetSdk 32; versionCode 3; versionName '3.0-beta' } }
