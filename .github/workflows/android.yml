@@ -20,6 +20,6 @@ jobs:
       - run: gradle :app:assembleDebug
       - uses: actions/upload-artifact@v4
         with:
-          name: JARVIS-Beta-1.0
+          name: JARVIS-JU-Beta-3.0
           path: app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
