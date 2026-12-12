@@ -1,0 +1,5 @@
+package com.jarvis.mobile;
+import android.app.*;import android.content.*;
+public class BootReceiver extends BroadcastReceiver {
+ public void onReceive(Context c,Intent i){if(!Intent.ACTION_BOOT_COMPLETED.equals(i.getAction())||!c.getSharedPreferences("memory",0).getBoolean("boot_reminder",false))return;NotificationManager n=c.getSystemService(NotificationManager.class);n.createNotificationChannel(new NotificationChannel("jarvis_boot","Inicialização do Jarvis",NotificationManager.IMPORTANCE_DEFAULT));Intent open=new Intent(c,MainActivity.class);n.notify(72,new Notification.Builder(c,"jarvis_boot").setSmallIcon(android.R.drawable.ic_btn_speak_now).setContentTitle("Olá, Flávio! JARVIS disponível").setContentText("Toque para abrir e ativar o assistente.").setContentIntent(PendingIntent.getActivity(c,72,open,PendingIntent.FLAG_IMMUTABLE|PendingIntent.FLAG_UPDATE_CURRENT)).setAutoCancel(true).build());}
+}
